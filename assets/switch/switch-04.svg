@@ -1,0 +1,33 @@
+<svg width="160" height="288" viewBox="0 0 160 288" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect x="1" y="1" width="158" height="286" rx="13" fill="#273840"/>
+<rect x="1" y="1" width="158" height="286" rx="13" stroke="#5C7E8F" stroke-width="2"/>
+<rect x="20" y="24" width="120" height="240" rx="9" fill="#0F191E"/>
+<g clip-path="url(#clip0_143_698)">
+<rect x="24" y="28" width="112" height="232" rx="6" fill="#405A66"/>
+<rect x="24" y="28" width="112" height="32" fill="#5C7E8F"/>
+<rect x="24" y="58" width="112" height="2" fill="#273840"/>
+<g opacity="0.05" filter="url(#filter0_f_143_698)">
+<ellipse cx="79.5" cy="202.5" rx="28.5" ry="45.5" fill="#A1CBE1"/>
+</g>
+<g opacity="0.15" filter="url(#filter1_f_143_698)">
+<path d="M80 59L81.1912 113.182L86.101 66.4783L83.3677 118.77L91.1472 87.6202L84.9619 128.98L94.2658 118.77L85.6981 142.046L94.9178 154.542L85.4491 155.71L92.9904 188.75L84.2578 167.608L88.8168 215.48L82.3304 175.684L83.1187 230.11L80 178.54L76.8813 230.11L77.6696 175.684L71.1832 215.48L75.7422 167.608L67.0096 188.75L74.5509 155.71L65.0822 154.542L74.3019 142.046L65.7342 118.77L75.0381 128.98L68.8528 87.6202L76.6323 118.77L73.8989 66.4783L78.8088 113.182L80 59Z" fill="#A1CBE1"/>
+</g>
+</g>
+<rect x="76" y="91" width="8" height="40" rx="2" fill="#E4EFF6"/>
+<circle cx="80" cy="203" r="17" stroke-width="6" stroke="#E4EFF6"/>
+<defs>
+<filter id="filter0_f_143_698" x="34" y="140" width="91" height="125" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="8.5" result="effect1_foregroundBlur_143_698"/>
+</filter>
+<filter id="filter1_f_143_698" x="50.082" y="44" width="59.8359" height="201.11" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="7.5" result="effect1_foregroundBlur_143_698"/>
+</filter>
+<clipPath id="clip0_143_698">
+<rect x="24" y="28" width="112" height="232" rx="6" fill="white"/>
+</clipPath>
+</defs>
+</svg>

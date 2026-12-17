@@ -1,0 +1,20 @@
+<svg width="160" height="288" viewBox="0 0 160 288" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect x="1" y="1" width="158" height="286" rx="13" fill="#273840"/>
+<rect x="1" y="1" width="158" height="286" rx="13" stroke="#5C7E8F" stroke-width="2"/>
+<rect x="20" y="24" width="120" height="240" rx="9" fill="#0F191E"/>
+<rect x="24" y="28" width="112" height="232" rx="6" fill="#405A66"/>
+<rect x="24" y="28" width="112" height="32" fill="#5C7E8F"/>
+<rect x="24" y="58" width="112" height="2" fill="#273840"/>
+<g opacity="0.15" filter="url(#filter0_f_143_680)">
+<path d="M80 60L82.1442 116.061L90.9819 67.7377L86.0619 121.843L100.065 89.6128L88.9314 132.407L105.679 121.843L90.2566 145.927L106.852 158.855L89.8083 160.064L103.383 194.25L87.6641 172.375L95.8702 221.907L84.1947 180.73L85.6136 237.044L80 183.686L74.3864 237.044L75.8053 180.73L64.1298 221.907L72.3359 172.375L56.6173 194.25L70.1917 160.064L53.1479 158.855L69.7434 145.927L54.3215 121.843L71.0686 132.407L59.9351 89.6128L73.9381 121.843L69.0181 67.7377L77.8558 116.061L80 60Z" fill="#A1CBE1"/>
+</g>
+<rect x="76" y="91" width="8" height="40" rx="2" fill="#E4EFF6"/>
+<circle cx="80" cy="203" r="17" stroke-width="6" stroke="#E4EFF6"/>
+<defs>
+<filter id="filter0_f_143_680" x="38.1479" y="45" width="83.7041" height="207.044" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="7.5" result="effect1_foregroundBlur_143_680"/>
+</filter>
+</defs>
+</svg>

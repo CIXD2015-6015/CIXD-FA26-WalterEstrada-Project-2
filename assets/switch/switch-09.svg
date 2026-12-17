@@ -1,0 +1,20 @@
+<svg width="160" height="288" viewBox="0 0 160 288" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect x="1" y="1" width="158" height="286" rx="13" fill="#273840"/>
+<rect x="1" y="1" width="158" height="286" rx="13" stroke="#5C7E8F" stroke-width="2"/>
+<rect x="20" y="24" width="120" height="240" rx="9" fill="#0F191E"/>
+<rect x="24" y="28" width="112" height="232" rx="6" fill="#405A66"/>
+<rect x="24" y="228" width="112" height="32" fill="#5C7E8F"/>
+<rect x="24" y="228" width="112" height="2" fill="#273840"/>
+<rect x="76" y="91" width="8" height="40" rx="2" fill="#E4EFF6"/>
+<circle cx="80" cy="203" r="17" stroke-width="6" stroke="#E4EFF6"/>
+<g opacity="0.45" filter="url(#filter0_f_143_748)">
+<path d="M80 66L81.7471 120.182L88.9482 73.4783L84.9393 125.77L96.3492 94.6202L87.2774 135.98L100.923 125.77L88.3572 149.046L101.879 161.542L87.992 162.71L99.0526 195.75L86.2448 174.608L92.9313 222.48L83.4179 182.684L84.5741 237.11L80 185.54L75.426 237.11L76.5821 182.684L67.0687 222.48L73.7552 174.608L60.9475 195.75L72.008 162.71L58.1205 161.542L71.6428 149.046L59.0768 125.77L72.7226 135.98L63.6508 94.6202L75.0607 125.77L71.0518 73.4783L78.2529 120.182L80 66Z" fill="#A1CBE1"/>
+</g>
+<defs>
+<filter id="filter0_f_143_748" x="43.1206" y="51" width="73.7588" height="201.11" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="7.5" result="effect1_foregroundBlur_143_748"/>
+</filter>
+</defs>
+</svg>

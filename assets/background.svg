@@ -1,0 +1,34 @@
+<svg width="1440" height="1024" viewBox="0 0 1440 1024" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_80_96)">
+<rect width="1440" height="1024" fill="url(#paint0_radial_80_96)" style="mix-blend-mode:lighten"/>
+<rect width="1440" height="1043" fill="url(#paint1_radial_80_96)"/>
+<path d="M124 0V1024" stroke="#A1CBE1"/>
+<path d="M1555 215L-124 215" stroke="#A1CBE1"/>
+<path d="M914 0V1024" stroke="#A1CBE1"/>
+<path d="M1555 910L-124 910" stroke="#A1CBE1"/>
+<path d="M518 0V1024" stroke="#A1CBE1"/>
+<path d="M1555 562L-124 562" stroke="#A1CBE1"/>
+<path d="M1309 0V1024" stroke="#A1CBE1"/>
+<path d="M322 0V1024" stroke="#A1CBE1"/>
+<path d="M1555 389L-124 389" stroke="#A1CBE1"/>
+<path d="M1109 0V1024" stroke="#A1CBE1"/>
+<path d="M717 0V1024" stroke="#A1CBE1"/>
+<path d="M1555 737L-124 737" stroke="#A1CBE1"/>
+</g>
+<defs>
+<radialGradient id="paint0_radial_80_96" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(720 -493) rotate(90) scale(2040.5 2869.45)">
+<stop offset="0.197411" stop-color="#A1CBE1"/>
+<stop offset="0.695534" stop-color="#0F191E"/>
+</radialGradient>
+<radialGradient id="paint1_radial_80_96" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(720 -263.5) rotate(90) scale(1509.5 2084.07)">
+<stop offset="0.0217365" stop-color="#A1CBE1"/>
+<stop offset="0.217255" stop-color="#79A4BA"/>
+<stop offset="0.452256" stop-color="#405A66"/>
+<stop offset="0.634339" stop-color="#273840"/>
+<stop offset="0.870219" stop-color="#0F191E"/>
+</radialGradient>
+<clipPath id="clip0_80_96">
+<rect width="1440" height="1024" fill="white"/>
+</clipPath>
+</defs>
+</svg>

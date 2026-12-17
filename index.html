@@ -1,16 +1,212 @@
-<html>
-  <head>
-    <title>My Website</title>
-  </head>
-  <body>
-    <header>
-      <h1>Welcome to My Website</h1>
-    </header>
-    <main>
-      <p>This is a simple paragraph.</p>
-    </main>
-    <footer>
-      <p>&copy; 2023 My Website. All rights reserved.</p>
-    </footer>
-  </body>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Antiquation: A Learning Module on Planned Obsolescence</title>
+  <meta name="description" content="A short interactive learning module about planned obsolescence: lightbulbs, iPhones, and a lamp that is built to fail.">
+  <link rel="preload" href="fonts/roboto-900.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="icon" href="assets/lamp/lamp-00.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <main id="app">
+
+    <!-- Figma: Desktop - 1 (82:186) -->
+    <section class="screen" id="start" aria-labelledby="start-title" data-figma="Desktop - 1">
+      <div class="card card--wide">
+        <div class="card__body">
+          <h1 id="start-title" class="intro-title" tabindex="-1">
+            Learning Module:
+            <span class="intro-subtitle">Planned Obsolescence</span>
+          </h1>
+          <div class="card__status">
+            <p class="status">Status: Active</p>
+            <p class="status">Load: 0%</p>
+          </div>
+        </div>
+      </div>
+      <div class="screen__actions">
+        <a class="btn" href="#definition">Start</a>
+      </div>
+    </section>
+
+    <!-- Figma: Desktop - 2 (82:191), collapse: Desktop - 2 → 3 · Intro collapse (158:493) -->
+    <section class="screen" id="definition" aria-labelledby="definition-title" data-figma="Desktop - 2" hidden>
+      <div class="card card--wide" data-collapse>
+        <div class="card__body">
+          <h2 id="definition-title" class="card-heading" tabindex="-1">Planned Obsolescence:</h2>
+          <p class="definition-text">It is a business and design strategy where manufacturers intentionally limit a product's useful lifespan or desirability so consumers buy replacements more frequently.</p>
+          <div class="card__status">
+            <p class="status">Load: 20%</p>
+          </div>
+        </div>
+      </div>
+      <div class="screen__actions">
+        <a class="btn" href="#choose" data-collapse-trigger>Next</a>
+      </div>
+    </section>
+
+    <!-- Figma: Desktop - 3 (84:590) -->
+    <section class="screen" id="choose" aria-labelledby="choose-title" data-figma="Desktop - 3" hidden>
+      <h2 id="choose-title" class="screen-title screen-title--center" tabindex="-1">Choose a Path:</h2>
+      <nav class="paths" aria-label="Learning paths">
+        <a class="card card--tall path-card" href="#lightbulbs">
+          <span class="path-card__eyebrow">Learning Module:</span>
+          <span class="path-card__name">Lightbulbs</span>
+          <span class="status path-card__load">Load: 40%</span>
+        </a>
+        <a class="card card--tall path-card path-card--right" href="#iphones">
+          <span class="path-card__eyebrow">Learning Module:</span>
+          <span class="path-card__name">iPhones</span>
+          <span class="status path-card__load">Load: 40%</span>
+        </a>
+      </nav>
+    </section>
+
+    <!-- Figma: Desktop - 4 → 4.4 (82:202, 94:1000, 94:1044, 94:1088, 94:1132) -->
+    <section class="screen story" id="lightbulbs" aria-labelledby="lightbulbs-title" data-figma="Desktop - 4.4" hidden>
+      <h2 id="lightbulbs-title" class="screen-title" tabindex="-1">Lightbulbs</h2>
+      <div class="story__grid">
+        <article class="story__col">
+          <h3 class="story__label">The Decision</h3>
+          <div class="card card--square">
+            <div class="card__body">
+              <p class="story__headline">Top bulb life at 1,000 hours</p>
+              <p class="story__text">In 1924, the Phoebus cartel of bulb makers agreed to a 1,000-hour standard and fined members whose bulbs lasted longer.</p>
+            </div>
+          </div>
+        </article>
+        <article class="story__col">
+          <h3 class="story__label">The People</h3>
+          <div class="card card--square">
+            <div class="card__body">
+              <p class="story__headline">Users pay again and again</p>
+              <p class="story__text">Households bought bulbs more often and spent more over time, without knowing the short lifespan was chosen on purpose.</p>
+            </div>
+          </div>
+        </article>
+        <article class="story__col">
+          <h3 class="story__label">The World</h3>
+          <div class="card card--square">
+            <div class="card__body">
+              <p class="story__headline">More waste, less trust</p>
+              <p class="story__text">More bulbs were made and thrown away. An entire industry learned that profit can come from failure.</p>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="screen__actions story__actions">
+        <a class="btn" href="#iphones">iPhones</a>
+        <a class="btn" href="#ready">Next</a>
+      </div>
+    </section>
+
+    <!-- Figma: Desktop - 5 → 5.4 (82:207, 94:1183, 94:1227, 94:1271, 97:1386) -->
+    <section class="screen story" id="iphones" aria-labelledby="iphones-title" data-figma="Desktop - 5.4" hidden>
+      <h2 id="iphones-title" class="screen-title" tabindex="-1">iPhones</h2>
+      <div class="story__grid">
+        <article class="story__col">
+          <h3 class="story__label">The Decision</h3>
+          <div class="card card--square">
+            <div class="card__body">
+              <p class="story__headline">Slow the phone without saying so</p>
+              <p class="story__text">In 2017, an iOS update cut performance on older iPhones with worn batteries, and the release notes didn't mention it.</p>
+            </div>
+          </div>
+        </article>
+        <article class="story__col">
+          <h3 class="story__label">The People</h3>
+          <div class="card card--square">
+            <div class="card__body">
+              <p class="story__headline">Owners blamed the phone</p>
+              <p class="story__text">Apps felt sluggish, and some people bought new phones when a battery replacement would have fixed the problem.</p>
+            </div>
+          </div>
+        </article>
+        <article class="story__col">
+          <h3 class="story__label">The World</h3>
+          <div class="card card--square">
+            <div class="card__body">
+              <p class="story__headline">What happens when millions guess wrong?</p>
+              <p class="story__text">Who gains when a fixable phone gets replaced?</p>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="screen__actions story__actions">
+        <a class="btn" href="#lightbulbs">Lightbulbs</a>
+        <a class="btn" href="#ready">Next</a>
+      </div>
+    </section>
+
+    <!-- Figma: Desktop - 6 (82:212) -->
+    <section class="screen screen--center" id="ready" aria-labelledby="ready-title" data-figma="Desktop - 6" hidden>
+      <h2 id="ready-title" class="big-title" tabindex="-1">Let's Test It Out!</h2>
+      <div class="frame-actions">
+        <a class="frame-btn" href="#choose">Go Back</a>
+        <a class="frame-btn" href="#test">Start</a>
+      </div>
+    </section>
+
+    <!-- Figma: Desktop - 7 (82:217) · Lamp set (102:1663) · Switch set (143:838) -->
+    <section class="screen test" id="test" aria-labelledby="test-title" data-figma="Desktop - 7" hidden>
+      <div class="test__lamp" aria-hidden="false">
+        <img class="lamp lamp--on" id="lamp-on" src="assets/lamp/lamp-01.svg" alt="" width="1088" height="1105">
+        <img class="lamp lamp--off" id="lamp-off" src="assets/lamp/lamp-00.svg" alt="A hanging ceiling lamp. The light is off and the bulb looks intact." width="415" height="462">
+      </div>
+      <div class="test__panel">
+        <h2 id="test-title" class="test__question" tabindex="-1">Can you identify what has been planned to break down over time?</h2>
+        <button class="switch" id="switch" type="button" aria-pressed="false" aria-describedby="switch-status">
+          <img id="switch-img" src="assets/switch/switch-00.svg" alt="" width="160" height="288">
+          <span class="visually-hidden">Light switch</span>
+        </button>
+        <p class="test__hint" id="switch-status" aria-live="polite">The light is off. Press the switch.</p>
+        <a class="frame-btn test__next" id="test-next" href="#quiz" hidden>Next</a>
+      </div>
+    </section>
+
+    <!-- Figma: Desktop - 8 (82:219) -->
+    <section class="screen quiz" id="quiz" aria-labelledby="quiz-title" data-figma="Desktop - 8" hidden>
+      <div class="quiz__left">
+        <h2 id="quiz-title" class="quiz__question" tabindex="-1">How many times was planned obsolescence used?</h2>
+        <p class="quiz__error" id="quiz-error" aria-live="polite"></p>
+      </div>
+      <div class="card card--tall quiz__card">
+        <fieldset class="quiz__options">
+          <legend class="visually-hidden">Choose a number</legend>
+          <label class="quiz__option"><input type="radio" name="count" value="1"><span>1</span></label>
+          <label class="quiz__option"><input type="radio" name="count" value="2"><span>2</span></label>
+          <label class="quiz__option"><input type="radio" name="count" value="3"><span>3</span></label>
+          <label class="quiz__option"><input type="radio" name="count" value="4"><span>4</span></label>
+        </fieldset>
+        <p class="status quiz__load">Load: 80%</p>
+      </div>
+      <a class="frame-btn quiz__next" href="#answer" id="quiz-next">Next</a>
+    </section>
+
+    <!-- Figma: Desktop - 9 (82:225) -->
+    <section class="screen screen--center" id="answer" aria-labelledby="answer-title" data-figma="Desktop - 9" hidden>
+      <h2 id="answer-title" class="big-title" tabindex="-1">The right answer is...</h2>
+      <button class="frame-btn reveal" id="reveal" type="button" aria-describedby="reveal-feedback">
+        <span class="reveal__value" id="reveal-value">?</span>
+        <span class="visually-hidden" id="reveal-label">Reveal the answer</span>
+      </button>
+      <p class="reveal__hint" id="reveal-feedback" aria-live="polite">Tap to Reveal</p>
+      <div class="frame-actions frame-actions--end">
+        <a class="frame-btn" href="#done" id="answer-next" hidden>Next</a>
+      </div>
+    </section>
+
+    <!-- Figma: Desktop - 10 (102:1732) -->
+    <section class="screen screen--center" id="done" aria-labelledby="done-title" data-figma="Desktop - 10" hidden>
+      <h2 id="done-title" class="big-title" tabindex="-1">Congratulations on finishing this module!</h2>
+      <div class="frame-actions">
+        <a class="frame-btn frame-btn--flip" href="#start" id="restart">Start Over</a>
+      </div>
+    </section>
+
+  </main>
+  <script src="js/main.js"></script>
+</body>
 </html>
