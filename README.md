@@ -12,7 +12,7 @@ A short interactive module that teaches planned obsolescence by making you live 
 |---|---|
 | Live prototype | https://cixd2015-6015.github.io/CIXD-FA26-WalterEstrada-Project-2/ |
 | Figma design file | https://www.figma.com/design/7LIpsqSNSlaiR1XujM1dvb/UI-FA26-Project-2 |
-| Cover Story Canvas (FigJam) | `https://www.figma.com/board/bxCoMAE0AF6iwhQvMLQXDT/Project-2-x-Sprint-1?node-id=0-1&t=2SdLLYj7VAmjwtsE-1` |
+| Cover Story Canvas (FigJam) | https://www.figma.com/board/bxCoMAE0AF6iwhQvMLQXDT/Project-2-x-Sprint-1?node-id=0-1&t=2SdLLYj7VAmjwtsE-1 |
 | Summary | `ADD LINK OR PASTE BELOW` |
 
 ## Folder structure
