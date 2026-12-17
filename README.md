@@ -1,8 +1,8 @@
 # CIXD-FA26-WalterEstrada-Project-2
 
-**Antiquation:** a high-fidelity learning tool for understanding planned obsolescence, for Project 2 of UX/UI in the 21st Century.
+**Planned Obsolescence:** a high-fidelity learning tool for understanding planned obsolescence, for Project 2 of UX/UI in the 21st Century.
 
-A short interactive module that teaches planned obsolescence by making you live through it. You read two real cases (lightbulbs and iPhones), then you flip a light switch until the lamp gives out, and finally you work out what was built to fail.
+A short interactive module that teaches planned obsolescence by making you live through it! You read two real life cases, then you play through a real life experience, and finally you work out what was built to fail.
 
 **Headline claim:** Products can be designed to fail on purpose, and people usually blame themselves or the product, not the decision behind it.
 
