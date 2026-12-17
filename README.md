@@ -26,7 +26,3 @@ assets/            SVGs exported from Figma
   switch/          Switch component variants 00–17
 fonts/             Roboto Black, Anonymous Pro (SIL Open Font License)
 ```
-
-## Run locally
-
-Open `index.html` in a browser, or run `python3 -m http.server` in this folder and go to `http://localhost:8000`.
